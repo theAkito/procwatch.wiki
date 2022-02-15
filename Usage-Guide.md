@@ -12,6 +12,7 @@ So, if you need your initial config, just start the app once and the config beco
   "useMattermost": false,
   "useMatrix": false,
   "useRocketChat": false,
+  "useGotify": true,
   "useRevoltChat": false,
   "useMumble": false,
   "mail": {
@@ -58,6 +59,14 @@ So, if you need your initial config, just start the app once and the config beco
     "channel": "",
     "toUser": "",
     "message": "Process Finished"
+  },
+  "gotify": {
+    "url": "localhost:30999",
+    "token": "AXgI3C5Moz75xid",
+    "title": "Process Finished",
+    "message": "Watched process finished executing.",
+    "priority": 0,
+    "extras": {}
   },
   "debug": true
 }
