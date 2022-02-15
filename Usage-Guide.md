@@ -61,8 +61,8 @@ So, if you need your initial config, just start the app once and the config beco
     "message": "Process Finished"
   },
   "gotify": {
-    "url": "localhost:30999",
-    "token": "AXgI3C5Moz75xid",
+    "url": "localhost:5000",
+    "token": "AXgI3C5Moz75xsd",
     "title": "Process Finished",
     "message": "Watched process finished executing.",
     "priority": 0,
@@ -207,3 +207,6 @@ If this is set, channel name and Room ID will be ignored.
 
 `rocketChatMessage`:
 The message content.
+
+`gotify.token`:
+Application Token. NOT Client Token!
